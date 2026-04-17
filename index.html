@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h2>🤖 AI Task Manager</h2>
+
+    <div class="input-box">
+  <input type="text" id="taskInput" placeholder="Enter task">
+
+  <input type="date" id="dateInput">
+
+  <div class="time-row">
+    <input type="time" id="startTime">
+    <input type="time" id="endTime">
+  </div>
+
+  <!-- ✅ ADD THIS PART -->
+  <select id="categoryInput">
+    <option value="study">Study</option>
+    <option value="work">Work</option>
+    <option value="personal">Personal</option>
+  </select>
+
+  <button onclick="addTask()">Add Task</button>
+</div>
+
+    <div class="controls">
+      <button onclick="setFilter('all')">All</button>
+      <button onclick="setFilter('active')">Active</button>
+      <button onclick="setFilter('done')">Done</button>
+      <button onclick="clearDone()">Clear Done</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
